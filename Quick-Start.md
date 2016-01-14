@@ -33,7 +33,7 @@ To run SparkCLR app in local mode, Apache Spark distribution built with Scala 2.
 ````
 set JAVA_HOME=\path\to\OpenJDK7
 set SPARK_HOME=\path\to\spark-1.5.2-bin-hadoop2.6
-set path=%path%;\path\to\spark-1.5.2-bin-hadoop2.6\bin
+set path=%SPARK_HOME%;%path%
 set HADOOP_HOME=\path\to\winutils (see Notes section below for more details)
 ````
 
