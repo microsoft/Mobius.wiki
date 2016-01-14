@@ -42,8 +42,9 @@ The steps below run **Pi** example in local mode:
 * Invoke `sparkclr-submit.cmd` as follows:   
 ````  
     cd \path\to\runtime
-    scripts\sparkclr-submit.cmd 
-        --exe Pi.exe \path\to\Pi\bin\[debug|release] 
+    scripts\sparkclr-submit.cmd ^
+        --exe Pi.exe ^
+        \path\to\Pi\bin\[debug|release] ^
         spark.local.dir %temp%    
 ````
 
@@ -53,10 +54,11 @@ SparkCLR **runtime** needs to be copied over to the machine where you submit Spa
 **Pi** binaries need to copied to the machine where you submit the app:
 ````
 cd \path\to\runtime    
-scripts\sparkclr-submit.cmd 
-    --total-executor-cores 2 
-    --master <spark://host:port> 
-    --exe Pi.exe \path\to\Pi\bin\[debug|release]
+scripts\sparkclr-submit.cmd ^
+    --total-executor-cores 2 ^
+    --master <spark://host:port> ^ 
+    --exe Pi.exe ^
+    \path\to\Pi\bin\[debug|release] ^
     spark.local.dir %temp%
 ````
 ###### Cluster Mode
@@ -66,12 +68,13 @@ hdfs dfs -copyFromLocal \path\to\pi.zip hdfs://path/to/pi
 hdfs dfs -copyFromLocal \path\to\runtime\lib\spark-clr*.jar hdfs://path/to/spark-clr-jar
 
 cd \path\to\runtime
-scripts\sparkclr-submit.cmd 
-    --total-executor-cores 2
-    --deploy-mode cluster 
-    --master <spark://host:port>
-    --remote-sparkclr-jar hdfs://path/to/spark-clr-jar/spark-clr_2.10-1.5.200.jar
-    --exe Pi.exe hdfs://path/to/pi/pi.zip
+scripts\sparkclr-submit.cmd ^
+    --total-executor-cores 2 ^
+    --deploy-mode cluster ^
+    --master <spark://host:port> ^
+    --remote-sparkclr-jar hdfs://path/to/spark-clr-jar/spark-clr_2.10-1.5.200.jar ^
+    --exe Pi.exe ^
+    hdfs://path/to/pi/pi.zip ^
     spark.local.dir <full-path to temp directory on any spark worker>
 ````
 #### Notes
