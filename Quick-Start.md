@@ -42,7 +42,9 @@ The steps below run **Pi** example in local mode:
 * Invoke `sparkclr-submit.cmd` as follows:   
 ````  
     cd \path\to\runtime
-    scripts\sparkclr-submit.cmd --exe Pi.exe \path\to\Pi\bin\[debug|release] spark.local.dir %temp%    
+    scripts\sparkclr-submit.cmd 
+        --exe Pi.exe \path\to\Pi\bin\[debug|release] 
+        spark.local.dir %temp%    
 ````
 
 #### Spark Standalone Cluster
