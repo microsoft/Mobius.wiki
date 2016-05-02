@@ -1,4 +1,5 @@
-Welcome to the SparkCLR wiki!
-
-SparkCLR is pronounced like "sparkler".
-We welcome the feedback on design & code and contributions to the repo. We are in the process of setting up mailing lists for users and contributors. We will update this page in a few days with additional details.
+Useful links:
+* ReadMe file: [https://github.com/Microsoft/Mobius/blob/master/README.md](https://github.com/Microsoft/Mobius/blob/master/README.md)
+* Other notes: [https://github.com/Microsoft/Mobius/tree/master/notes](https://github.com/Microsoft/Mobius/tree/master/notes)
+* Design docs: [https://github.com/Microsoft/Mobius/tree/master/docs](https://github.com/Microsoft/Mobius/tree/master/docs)
+* API documentation: [https://github.com/Microsoft/Mobius/blob/master/csharp/Adapter/documentation/Mobius_API_Documentation.md](https://github.com/Microsoft/Mobius/blob/master/csharp/Adapter/documentation/Mobius_API_Documentation.md)
